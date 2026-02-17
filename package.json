@@ -69,7 +69,8 @@
   },
   "dependencies": {
     "axios": "^1.6.0",
-    "ethers": "^6.9.0"
+    "ethers": "^6.9.0",
+    "blockintel-gate-sdk": "^0.3.6"
   },
   "peerDependencies": {
     "n8n-workflow": "*"
